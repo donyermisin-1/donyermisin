@@ -12,6 +12,6 @@ This repository is configured for GitHub Pages from the `main` branch, root fold
 
 Site: https://donyermisin-1.github.io/donyermisin/
 
-## Optional account setup
+## Accounts
 
-Firebase authentication and private Firestore rules are scaffolded but public sign-up is disabled by default. See [FIREBASE_SETUP.md](FIREBASE_SETUP.md) before enabling it.
+The Firebase authentication scaffold is disabled. Do not collect sign-in details until Firebase is configured, database rules are deployed, and the privacy/legal setup has been reviewed.
